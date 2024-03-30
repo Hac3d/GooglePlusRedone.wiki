@@ -1,5 +1,3 @@
-# Google services that we currently support.
-
 | Name            | Version       | Supported  |
 | --------------- |:-------------:| ----------:|
 | Google Homepage | `0.1`         | Yes        |
